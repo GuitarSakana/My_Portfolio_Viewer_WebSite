@@ -37,7 +37,7 @@ const translations = {
 
 const profiles: ProfileCardProps[] = [
     {
-    projectName: { KR: "Portfilio Gallery", JP: "Portfilio Gallery" },
+    projectName: { KR: "Portfolio Gallery", JP: "Portfolio Gallery" },
     projectDate: "2025.11-2025.11",
     picture: { KR: "/images/design-mode-pf-pic/pf_pic_9.png", JP: "/images/design-mode-pf-pic-jp/pf_pic_9.png" },
     date: "2025-11-08",
