@@ -38,11 +38,11 @@ const translations = {
 const profiles: ProfileCardProps[] = [
   {
     projectName: { KR: "청구발행 시스템", JP: "請求発行システム" },
-    projectDate: "2026.02-2026.07",
+    projectDate: "2026.01-2026.07",
     picture: { KR: "/images/design-mode-pf-pic/pf_pic_10.png", JP: "/images/design-mode-pf-pic-jp/pf_pic_10.png" },
-    date: "2026-02-02",
+    date: "2026-01-05",
     skillTag: ["Java", "Spring Boot", "MyBatis", "Oracle", "Junit4"],
-    pdfUrl: { KR: "/pdfs-kr/PortFolio_어양록_청구발행 시스템(2026.02 ~ 2026.07).pdf", JP: "/pdfs-jp/PortFolio_魚洋緑_請求発行システム.pdf" },
+    pdfUrl: { KR: "/pdfs-kr/PortFolio_어양록_청구발행 시스템(2026.01 ~ 2026.07).pdf", JP: "/pdfs-jp/PortFolio_魚洋緑_請求発行システム.pdf" },
     company: { KR: "도쿄전력 / 청구발행 팀", JP: "T社 / 請求発行チーム" },
   },
   {
