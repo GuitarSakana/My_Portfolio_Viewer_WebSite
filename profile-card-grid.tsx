@@ -36,7 +36,16 @@ const translations = {
 }
 
 const profiles: ProfileCardProps[] = [
-    {
+  {
+    projectName: { KR: "청구발행 시스템", JP: "請求発行システム" },
+    projectDate: "2026.02-2026.07",
+    picture: { KR: "/images/design-mode-pf-pic/pf_pic_10.png", JP: "/images/design-mode-pf-pic-jp/pf_pic_10.png" },
+    date: "2026-02-02",
+    skillTag: ["Java", "Spring Boot", "MyBatis", "Oracle", "Junit4"],
+    pdfUrl: { KR: "/pdfs-kr/PortFolio_어양록_청구발행 시스템(2026.02 ~ 2026.07).pdf", JP: "/pdfs-jp/PortFolio_魚洋緑_請求発行システム.pdf" },
+    company: { KR: "도쿄전력 / 청구발행 팀", JP: "T社 / 請求発行チーム" },
+  },
+  {
     projectName: { KR: "Portfolio Gallery", JP: "Portfolio Gallery" },
     projectDate: "2025.11-2025.11",
     picture: { KR: "/images/design-mode-pf-pic/pf_pic_9.png", JP: "/images/design-mode-pf-pic-jp/pf_pic_9.png" },
@@ -143,7 +152,10 @@ export default function ProfileCardGrid({
   const filteredProfiles = profiles.filter((profile) => {
     let matchesFilter = true
 
-    if (selectedFilter === "2025") {
+    if (selectedFilter === "2026") {
+      const projectYear = new Date(profile.date).getFullYear()
+      matchesFilter = projectYear === 2026
+    } else if (selectedFilter === "2025") {
       const projectYear = new Date(profile.date).getFullYear()
       matchesFilter = projectYear === 2025
     } else if (selectedFilter === "2024") {
@@ -223,6 +235,17 @@ export default function ProfileCardGrid({
               )}
             >
               All
+            </button>
+            <button
+              onClick={() => setSelectedFilter("2026")}
+              className={cn(
+                "rounded-full px-6 py-2.5 text-sm font-medium transition-all",
+                selectedFilter === "2026"
+                  ? "bg-white text-blue-600 shadow-[6px_6px_12px_rgba(0,0,0,0.1),-6px_-6px_12px_rgba(255,255,255,0.9)]"
+                  : "bg-white text-gray-700 shadow-[2px_2px_5px_rgba(0,0,0,0.05),-2px_-2px_5px_rgba(255,255,255,0.8)] hover:shadow-[6px_6px_12px_rgba(0,0,0,0.1),-6px_-6px_12px_rgba(255,255,255,0.9)]",
+              )}
+            >
+              2026
             </button>
             <button
               onClick={() => setSelectedFilter("2025")}
